@@ -1,0 +1,7 @@
+{
+  "sandbox_mode": true,
+  "filtered_attributes": true,
+  "secure_configuration": true,
+  "tracing_enabled": true,
+  "depth_guard": true
+}
